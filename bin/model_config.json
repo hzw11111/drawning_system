@@ -1,0 +1,26 @@
+{
+  "model_type": "1",
+  "input_shape": [
+    606,
+    9
+  ],
+  "hidden_size": 256,
+  "num_layers": 3,
+  "num_classes": 10,
+  "dropout": 0.4,
+  "sequence_length": 606,
+  "class_names": [
+    "蛙泳",
+    "蝶泳",
+    "仰泳左侧",
+    "仰泳右侧",
+    "自由泳左侧",
+    "自由泳右侧",
+    "滚翻",
+    "转身",
+    "蹬壁",
+    "边上技术动作"
+  ],
+  "best_val_accuracy": 0.875,
+  "test_accuracy": 0.8620689655172413
+}
